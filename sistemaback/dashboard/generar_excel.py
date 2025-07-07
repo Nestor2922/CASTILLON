@@ -3,6 +3,8 @@ import pyodbc
 from datetime import datetime
 import os
 
+import utils.transport
+import utils.session
 # Datos de conexión
 server = '26.197.3.252'
 database = 'SISTEMA_LANDMECH'
